@@ -1,0 +1,19 @@
+@"
+.venv/
+dataset/
+dataset_sface/
+attendance_proofs/
+unknown_faces/
+models/
+weights/
+qr_codes/
+__pycache__/
+*.pyc
+attendance.csv
+label_map.json
+lbph_model.yml
+student_embeddings.json
+updated.py
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+
+
